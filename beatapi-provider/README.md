@@ -42,6 +42,6 @@ hermes chat --provider beatapi -m claude-sonnet-5-5
 - **No extras:** No tools, hooks, middleware, shell commands, background processes, telemetry, or self-updating code.
 - **Privacy Policy:** https://beatapi.io/privacy-policy
 - **Terms of Service:** https://beatapi.io/terms-of-service
-- **Docs & Support:** https://docs.beatapi.io · support@beatapi.io
+- **Docs & Support:** https://beatapi.io/docs · support@beatapi.io
 
 Looking for BeatAPI's multimodal image & video Studio MCP server and creative skill? See the [root README](../README.md).

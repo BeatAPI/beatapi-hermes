@@ -62,7 +62,7 @@ Never quote prices from memory. Before starting a paid render (or whenever the u
 2. State the model name, key parameters (resolution, duration, aspect ratio, audio toggle), and current USD rate clearly in plain language before calling `generate_image` or `generate_video`.
 3. Wait for explicit confirmation before running expensive or multi-render batches.
 
-For audio generation or non-visual capabilities not hosted on BeatAPI Studio, explain that `studio.beatapi.io/mcp` focuses on the 69 visual models (35 image + 34 video) and point the user to the optional API-key setup in the plugin README or `https://docs.beatapi.io`.
+For audio generation or non-visual capabilities not hosted on BeatAPI Studio, explain that `studio.beatapi.io/mcp` focuses on the 69 visual models (35 image + 34 video) and point the user to the optional API-key setup in the plugin README or `https://beatapi.io/docs`.
 
 ## Recommended workflow for BeatAPI media tasks
 
@@ -88,4 +88,4 @@ For audio generation or non-visual capabilities not hosted on BeatAPI Studio, ex
 - Do not bypass Hermes's `untrusted` approval flow by calling BeatAPI directly with ad-hoc scripts or raw HTTP commands.
 - Do not invent model IDs, capabilities, or prices.
 
-Docs: https://docs.beatapi.io · Pricing: https://beatapi.io/pricing · Models: https://beatapi.io/model
+Docs: https://beatapi.io/docs · Pricing: https://beatapi.io/pricing · Models: https://beatapi.io/model

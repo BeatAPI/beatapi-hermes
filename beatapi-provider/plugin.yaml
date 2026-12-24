@@ -4,7 +4,7 @@ version: 1.0.0
 description: "BeatAPI: run Hermes on 58+ flagship chat LLMs (Claude, GPT, Gemini, DeepSeek, Kimi, GLM, Qwen, Grok) with one API key and pay-as-you-go balance"
 author: BeatAPI
 license: MIT
-homepage: https://docs.beatapi.io
+homepage: https://beatapi.io/docs
 requires_hermes: ">=0.22.0"
 requires_env:
   - BEATAPI_API_KEY

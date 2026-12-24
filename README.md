@@ -106,7 +106,7 @@ hermes mcp logout beatapi
 - **Root plugin (`beatapi`):** Configuration-only Agent Plugins v1 package (`plugin.json`, `mcp.json`, `skills/beatapi/SKILL.md`). Zero Python code, no hooks, no middleware, no shell commands, no local file access, no telemetry, and no self-updater.
 - **Network calls (`beatapi`):** Connects only to `https://studio.beatapi.io/mcp` (and BeatAPI OAuth endpoints during `hermes mcp login beatapi`). Prompts, creative kit metadata, and submitted reference URLs go to BeatAPI and upstream model providers. Saved Creative Kit reference images are hosted on Beat Studio's R2 bucket as permanent link-accessible objects. Remote MCP tools can evolve on the server independently of the catalog SHA pin.
 - **Credentials:** Managed exclusively by Hermes's built-in MCP OAuth store (for `beatapi`) and Hermes's provider credential flow (for `beatapi-provider`). Neither plugin reads local credential files or third-party auth stores.
-- **Documentation:** https://docs.beatapi.io
+- **Documentation:** https://beatapi.io/docs
 - **Pricing & Models:** https://beatapi.io/pricing · https://beatapi.io/model
 - **Privacy Policy:** https://beatapi.io/privacy-policy
 - **Terms of Service:** https://beatapi.io/terms-of-service
